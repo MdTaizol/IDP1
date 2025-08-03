@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Dog E-Commerce</title>
+    <!-- Link to the CSS file (Assuming your CSS is in a separate file) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+
+
+
+
+
+<!-- This should go inside your index.html file, inside the <body> tag -->
+    <header class="header">
+        <div class="dog-animation">
+            <img src="dog.png" alt="Animated Dog" class="dog" id="dog">
+        </div>
+        <div class="header-content">
+            <h1>Welcome to Pet Dog Store!</h1>
+            <p>Find the best pets and accessories for your furry friends!</p>
+        </div>
+    </header>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Navigation Menu -->
+    <header>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#cart">Cart (0)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+<hr/>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to the Pet Dog Store!</h1>
+        <p>Your one-stop shop for everything your dog needs!</p>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="shop">
+        <h2>Shop Our Bestselling Products</h2>
+        <div class="products">
+            <!-- Product 1 -->
+            <div class="product">
+                <img src="dog.png" alt="Dog Toy">
+                <h3>Interactive Dog Toy</h3>
+                <p>Price: $15.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="product">
+                <img src="dog.png" alt="Dog Food">
+                <h3>Premium Dog Food</h3>
+                <p>Price: $30.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <!-- Product 3 -->
+            <div class="product">
+                <img src="dog.png" alt="Dog Collar">
+                <h3>Stylish Dog Collar</h3>
+                <p>Price: $12.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <!-- Product 4 -->
+            <div class="product">
+                <img src="dog.png" alt="Dog Bed">
+                <h3>Cozy Dog Bed</h3>
+                <p>Price: $49.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>We are passionate about dogs and offer a variety of products that will keep your furry friend happy and healthy. Our mission is to provide high-quality products for dogs at affordable prices.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>If you have any questions or need assistance, feel free to reach out to us!</p>
+        <form action="#" method="post">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Your Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Shopping Cart Section (Visible when products are added) -->
+    <section id="cart" class="cart">
+        <h2>Your Shopping Cart</h2>
+        <div class="cart-items">
+            <!-- Cart items will appear here (dynamically updated via JavaScript) -->
+        </div>
+        <div class="cart-summary">
+            <p>Total: $0.00</p>
+            <button>Checkout</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Pet Dog E-Commerce | All Rights Reserved</p>
+        <p>Follow us on social media: <a href="#">Facebook</a>, <a href="#">Instagram</a>, <a href="#">Twitter</a></p>
+    </footer>
+
+</body>
+</html>
